@@ -41,8 +41,8 @@ I make software for clients all over the world that works without a manual and j
 
 <!-- stats:start -->
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.b063b1d3.svg"><img alt="Last 12 months on GitHub: 5,004 contributions, 108 active days, longest streak 28 days." src="assets/stats-figures-light.1503e0c8.svg" width="404" align="top"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weeks-dark.86f94d01.svg"><img alt="Contributions per week over the last 12 months, one bar per week. 25 of 53 weeks had activity." src="assets/stats-weeks-light.f33456a6.svg" width="404" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.4f3bfc35.svg"><img alt="Last 12 months on GitHub: 5,190 contributions, 108 active days, longest streak 28 days." src="assets/stats-figures-light.4c44c2bd.svg" width="404" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weeks-dark.2083bc7a.svg"><img alt="Contributions per week over the last 12 months, one bar per week. 25 of 53 weeks had activity." src="assets/stats-weeks-light.aaa39770.svg" width="404" align="top"></picture>
 </p>
 <!-- stats:end -->
 
@@ -77,4 +77,4 @@ The animations are CSS inside the SVG files, so they run without JavaScript and 
 
 </details>
 
-<sub><!-- updated:start -->Updated November 30, 2026<!-- updated:end --></sub>
+<sub><!-- updated:start -->Updated December 1, 2026<!-- updated:end --></sub>
