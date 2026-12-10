@@ -41,8 +41,8 @@ I make software for clients all over the world that works without a manual and j
 
 <!-- stats:start -->
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.8da682ff.svg"><img alt="Last 12 months on GitHub: 5,387 contributions, 112 active days, longest streak 28 days." src="assets/stats-figures-light.50209280.svg" width="404" align="top"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weeks-dark.336362d4.svg"><img alt="Contributions per week over the last 12 months, one bar per week. 26 of 53 weeks had activity." src="assets/stats-weeks-light.687ac112.svg" width="404" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.c8861774.svg"><img alt="Last 12 months on GitHub: 5,575 contributions, 113 active days, longest streak 28 days." src="assets/stats-figures-light.a7435730.svg" width="404" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weeks-dark.0ff540c2.svg"><img alt="Contributions per week over the last 12 months, one bar per week. 26 of 53 weeks had activity." src="assets/stats-weeks-light.bd83f567.svg" width="404" align="top"></picture>
 </p>
 <!-- stats:end -->
 
@@ -77,4 +77,4 @@ The animations are CSS inside the SVG files, so they run without JavaScript and 
 
 </details>
 
-<sub><!-- updated:start -->Updated December 9, 2026<!-- updated:end --></sub>
+<sub><!-- updated:start -->Updated December 10, 2026<!-- updated:end --></sub>
