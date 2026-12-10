@@ -27,6 +27,10 @@ I make software for clients all over the world that works without a manual and j
 </p>
 <!-- projects:end -->
 
+### Security
+
+I look for security holes in open-source software and report them privately to the maintainers first. So far that has led to [15 published security advisories in Zammad](https://github.com/zammad/zammad/security/advisories), the helpdesk I run myself.
+
 ### Toolbox
 
 <!-- toolbox:start -->
