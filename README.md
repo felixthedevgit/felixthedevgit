@@ -45,8 +45,8 @@ I look for security holes in open-source software and report them privately to t
 
 <!-- stats:start -->
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.c8861774.svg"><img alt="Last 12 months on GitHub: 5,575 contributions, 113 active days, longest streak 28 days." src="assets/stats-figures-light.a7435730.svg" width="404" align="top"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weeks-dark.0ff540c2.svg"><img alt="Contributions per week over the last 12 months, one bar per week. 26 of 53 weeks had activity." src="assets/stats-weeks-light.bd83f567.svg" width="404" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.5fe8411b.svg"><img alt="Last 12 months on GitHub: 5,707 contributions, 114 active days, longest streak 28 days." src="assets/stats-figures-light.30a295b1.svg" width="404" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weeks-dark.a3988d18.svg"><img alt="Contributions per week over the last 12 months, one bar per week. 26 of 53 weeks had activity." src="assets/stats-weeks-light.f08e7c58.svg" width="404" align="top"></picture>
 </p>
 <!-- stats:end -->
 
@@ -81,4 +81,4 @@ The animations are CSS inside the SVG files, so they run without JavaScript and 
 
 </details>
 
-<sub><!-- updated:start -->Updated December 10, 2026<!-- updated:end --></sub>
+<sub><!-- updated:start -->Updated December 11, 2026<!-- updated:end --></sub>
