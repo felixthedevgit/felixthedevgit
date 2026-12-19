@@ -81,4 +81,4 @@ The animations are CSS inside the SVG files, so they run without JavaScript and 
 
 </details>
 
-<sub><!-- updated:start -->Updated December 18, 2026<!-- updated:end --></sub>
+<sub><!-- updated:start -->Updated December 19, 2026<!-- updated:end --></sub>
