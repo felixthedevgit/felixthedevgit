@@ -45,7 +45,7 @@ I look for security holes in open-source software and report them privately to t
 
 <!-- stats:start -->
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.d183d5b6.svg"><img alt="Last 12 months on GitHub: 5,954 contributions, 121 active days, longest streak 28 days." src="assets/stats-figures-light.c0d90a3b.svg" width="404" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-figures-dark.af7b9475.svg"><img alt="Last 12 months on GitHub: 5,972 contributions, 121 active days, longest streak 28 days." src="assets/stats-figures-light.467f9a59.svg" width="404" align="top"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weeks-dark.478f7c63.svg"><img alt="Contributions per week over the last 12 months, one bar per week. 27 of 53 weeks had activity." src="assets/stats-weeks-light.971592bb.svg" width="404" align="top"></picture>
 </p>
 <!-- stats:end -->
@@ -81,4 +81,4 @@ The animations are CSS inside the SVG files, so they run without JavaScript and 
 
 </details>
 
-<sub><!-- updated:start -->Updated December 21, 2026<!-- updated:end --></sub>
+<sub><!-- updated:start -->Updated December 22, 2026<!-- updated:end --></sub>
